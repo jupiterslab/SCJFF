@@ -1,6 +1,6 @@
 # SCJFF 2027 Website Proposal — GitHub Pages Setup
 
-The complete proposed V1.6 website has **already been committed** to this repository. The root contains `index.html`, all seven main website pages, footer-only Contact Us, the board `review.html` guide, and the `assets/` folder with its images.
+The SCJFF 2027 design prototype is committed to this repository. It contains seven primary pages, the supporting `gallery.html` page linked from the footer, footer-only `contact.html`, a black-and-grey `404.html` page, the stakeholder `review.html` guide, and the `assets/` folder.
 
 ## Enable the browser preview
 
@@ -17,11 +17,13 @@ No manual file upload is required. The files are already in `main`.
 - Horizontal, scrollable Our Impact timeline with verified founding and 2026 program announcements plus explicit placeholders.
 - Festival information accents in green.
 - A concise Our Story and text-only leadership roster.
+- A Festival Gallery supporting page, linked from the footer without adding another primary navigation item.
+- A 404 page with the "Black to Home" link.
 - Shop with AI-generated, photographic-style concept merchandise models.
 - Footer-only Contact Us page.
 
 ## Important
 
-This is a **public prototype**, not the live SCJFF site. Online payments, shop checkout, applications, and automatic daily On This Day content publishing are **not** connected. Some historical timeline periods intentionally remain placeholders until leadership confirms them. Do not place confidential board materials or private information in this public repository.
+This is a **public prototype**, not the live SCJFF site. Online payments, shop checkout, applications, and automatic daily On This Day content publishing are **not** connected. Some historical timeline periods and Gallery year assignments remain placeholders until leadership confirms them. Gallery photographs are existing site assets; photo credits and permissions require confirmation before publication. Do not place confidential board materials or private information in this public repository.
 
 Sources for public content: https://www.juneteenthfreedomfest.com/about and https://www.juneteenthfreedomfest.com/.
