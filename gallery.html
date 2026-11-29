@@ -10,7 +10,15 @@ main{max-width:1536px;margin:auto}.intro{padding:68px clamp(28px,6vw,96px) 31px}
 footer{background:#000;color:#fff;padding:40px clamp(28px,5.5vw,96px);display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:38px}.tagline{font-size:clamp(22px,3vw,38px);line-height:1.08;letter-spacing:-.04em;font-weight:800}.tagline em{font-family:Georgia,serif;font-weight:400}.links{display:grid;grid-template-columns:1fr 1fr;gap:9px 16px;font-size:12px}.contact{display:flex;flex-direction:column;gap:10px;font-size:12px}footer a:hover{color:var(--yellow)}.copy{background:#000;color:#888;border-top:1px solid #333;padding:14px clamp(28px,5.5vw,96px);font-size:11px}
 @media(max-width:850px){.head{min-height:74px}.toggle{display:block}nav.top{display:none;position:absolute;top:74px;left:0;right:0;background:#000;flex-direction:column;align-items:stretch;gap:15px;padding:18px 6%}nav.top.open{display:flex}.grid{grid-template-columns:repeat(2,1fr)}footer{grid-template-columns:1fr 1fr}}
 @media(max-width:570px){.grid{grid-template-columns:1fr}footer{grid-template-columns:1fr}}
-</style><style id="gallery-hidden-behavior">[hidden]{display:none!important}</style></head><body>
+</style><style id="gallery-hidden-behavior">[hidden]{display:none!important}</style><style id="scjff-visual-hierarchy-spacing">
+
+/* Gallery title, year controls and image grid are distinct reading levels. */
+.intro{padding-top:clamp(64px,6.2vw,86px)!important;padding-bottom:clamp(28px,3vw,40px)!important}
+.controls{padding-bottom:clamp(26px,3vw,41px)!important}
+.grid{gap:clamp(10px,1.1vw,16px)!important}
+.note{margin-top:clamp(24px,3vw,37px)!important;margin-bottom:clamp(49px,5vw,70px)!important}
+@media(max-width:570px){.intro{padding-top:52px!important;padding-bottom:24px!important}.controls{padding-bottom:25px!important}}
+</style></head><body>
 <header><div class="head"><a class="brand" href="index.html" aria-label="South Carolina Juneteenth Freedom Fest Home"><small>South Carolina</small><b>Juneteenth</b><span>Freedom Fest</span></a><button class="toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu ☰</button><nav id="main-menu" class="top" aria-label="Primary navigation"><a href="index.html">Home</a><a href="impact.html">Our Impact</a><a href="festival.html">Festival</a><a href="involved.html">Get Involved</a><a href="about.html">About</a><a href="shop.html">Shop</a><a class="donate" href="donate.html">Donate</a></nav></div></header>
 <main><section class="intro"><p class="eyebrow">Festival Archive</p><h1>Festival Gallery.</h1><p>Moments from the celebrations that brought us together.</p></section>
 <div class="controls"><button id="all-years" type="button">All years</button><label for="year">Festival year</label><select id="year"><option value="all">Select festival year</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option></select></div>
